@@ -1,0 +1,271 @@
+    {
+      "heading": "G9_Length and Perimeter",
+  "topics": [
+    {
+      "heading": "Length and Perimeter",
+      "questions": [
+  
+
+  {
+    "questionNo": 1,
+    "question": [
+      "To accurately calculate perimeters, all measurements must be in the same unit. Convert a distance of 3.82 kilometres into metres."
+    ],
+    "options": [
+      "38.2 m",
+      "382 m",
+      "3820 m",
+      "38200 m"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Convert a precise measurement of 715 millimetres into centimetres.",
+      "<br>The measurement is ______ cm."
+    ],
+    "input": [""],
+    "answer": ["71.5"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A glazier is cutting a rectangular pane of glass for a window. The height of the pane is given as 1.8 m, and the width is given as 640 mm. State the height and width of this glass pane in centimetres (cm)."
+    ],
+    "options": [
+      "Height = 180 cm, Width = 640 cm",
+      "Height = 180 cm, Width = 64 cm",
+      "Height = 18 cm, Width = 6.4 cm",
+      "Height = 1800 cm, Width = 64 cm"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A craft worker has a roll of ribbon that is exactly 5 m long. They cut off a piece that is 85 cm long for a gift box. What is the length of the remaining ribbon in centimetres?",
+      "<br>The remaining ribbon is ______ cm long."
+    ],
+    "input": [""],
+    "answer": ["415"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Examine the L-shaped concrete path below. All intersecting corners form perfect 90° angles. Determine the mathematical values of the unknown sides 'x' and 'y'."
+    ],
+    "options": [
+      "x = 15 cm, y = 9 cm",
+      "x = 10 cm, y = 6 cm",
+      "x = 15 cm, y = 6 cm",
+      "x = 9 cm, y = 6 cm"
+    ],
+    "answer": 1,
+    "image": "./asseSts/images/question/2.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Examine the step-shape below. All angles are 90°. Find the missing horizontal length 'a'.<br> <img width = '35%' src = './assests/images/question/3.png' >",
+      "<br>The length of 'a' is ______ cm."
+    ],
+    "input": [""],
+    "answer": ["22"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Calculate the perimeter of a rectangular tennis court that has a length of 24 metres and a width of 11 metres."
+    ],
+    "options": [
+      "35 m",
+      "264 m",
+      "70 m",
+      "58 m"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A regular octagon has small tick marks on every single one of its sides, indicating they are all of equal length. If one side is labelled as 9 cm, what is the total perimeter of the octagon?",
+      "<br>The perimeter is ______ cm."
+    ],
+    "input": [""],
+    "answer": ["72"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Use the \"push-out\" shortcut method to find the total perimeter of the compound shape below. All angles are 90°. (Assume the full left vertical side is 16 m)."
+    ],
+    "options": [
+      "48 m",
+      "60 m",
+      "72 m",
+      "36 m"
+    ],
+    "answer": 2,
+    "image": "./asseSts/images/question/4.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A triangular flower bed has a total perimeter of 60 metres. Two of the sides measure 22 metres and 19 metres. What is the length of the third, unknown side (x)?"
+    ],
+    "options": [
+      "18 m",
+      "19 m",
+      "21 m",
+      "41 m"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "An isosceles roof truss has a total perimeter of 64 cm. The base of the truss is 20 cm long. The other two sides have matching tick marks, meaning they are equal in length (let's call them 'x'). Calculate the length of one of these equal sides.",
+      "<br>The length of the equal side is ______ cm."
+    ],
+    "input": [""],
+    "answer": ["22"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A rectangular tablet screen has a total perimeter of 500 millimetres. If the long edge (length) is 160 mm, what is the exact measurement of the short edge (width)?"
+    ],
+    "options": [
+      "340 mm",
+      "180 mm",
+      "90 mm",
+      "170 mm"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A landscaper wants to put a new wooden fence around a rectangular orchard that is 120 metres long and 70 metres wide. The wooden fencing costs $3.50 per metre. What will be the total cost of the wood required to complete the fence?"
+    ],
+    "options": [
+      "$1330",
+      "$665",
+      "$29400",
+      "$380"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A piece of flexible aluminium wire is bent to form a perfect square with a side length of 20 cm. The exact same piece of wire is then unbent and reshaped to form a rectangle. If the width of this new rectangle is 15 cm, what must its length be?"
+    ],
+    "options": [
+      "35 cm",
+      "25 cm",
+      "20 cm",
+      "30 cm"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A cyclist is training on a rectangular park trail that has a length of 130 metres and a width of 70 metres. They want to ride a total distance of exactly 2 kilometres. How many complete laps of the park must the cyclist ride?",
+      "<br>The cyclist must ride ______ complete laps."
+    ],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Advanced: A large rectangular dining hall has a perimeter of 48 metres. The length of the hall is exactly three times as long as its width. By setting up an algebraic equation, find the exact area of this dining hall.<br><i> (Hint: First find the length and width, then Area = Length × Width).</i>"
+    ],
+    "options": [
+      "108 square metres",
+      "144 square metres",
+      "128 square metres",
+      "72 square metres"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A right-angled triangle has side lengths given as algebraic expressions. The total perimeter of this triangle is exactly 120 km. Find the numerical value of x.<br> <img width = '35%' src = './assests/images/question/5.png' >",
+      "<br>The value of x is ______."
+    ],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Examine the kite shape below. Instead of numbers, the side lengths are given as pronumerals (letters). The top two sides have matching tick marks (length 'x'), and the bottom two sides have matching tick marks (length 'y'). Which of the following is the correct mathematical formula for the perimeter (P) of this shape?"
+    ],
+    "options": [
+      "P = x × y",
+      "P = x + y",
+      "P = 2x + 2y",
+      "P = x² + y²"
+    ],
+    "answer": 2,
+    "image": "./asseSts/images/question/6.png"
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "A wildlife reserve enclosure is built in the shape of a pentagon (5 straight sides). Three of the fence sections are exactly 25 metres in length. The remaining two sections are 18.5 metres and 26.5 metres in length. What is the total perimeter of the enclosure?",
+      "<br>The perimeter of the enclosure is ______ metres."
+    ],
+    "input": [""],
+    "answer": ["120"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A rectangular canvas painting is 15 cm wide and 25 cm long. It is surrounded by a decorative wooden frame that is exactly 4 cm wide on all sides. Find the OUTSIDE perimeter of the framed painting."
+    ],
+    "options": [
+      "112 cm",
+      "80 cm",
+      "96 cm",
+      "128 cm"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "A roll of electrical wire is exactly 2 metres long. An electrician cuts it into two parts according to the ratio 3:5. Find the length of the longest part in centimetres.",
+      "<br>The longest part is ______ cm."
+    ],
+    "input": [""],
+    "answer": ["125"]
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Find the perimeter of the symmetrical T-shaped block below. All internal and external angles are 90°."
+    ],
+    "options": [
+      "64 cm",
+      "70 cm",
+      "82 cm",
+      "41 cm"
+    ],
+    "answer": 1,
+    "image": "./asseSts/images/question/7.png"
+  }
+
+
+
+]
+
+
+    }
+  ]
+}
